@@ -26,7 +26,7 @@ An operating system built for laptop style devices. it focuses on speed, battery
   - 64 Bit Architecture laptops only (laptops with intel, AMD CPUs, etc)
   - 2 GB RAM 
   - 16 GB storage
-  - UEFI only (2010+ laptops, preferably not netbooks*)
+  - UEFI only (2011+ laptops, preferably not netbooks*)
  
 - it is really recommended to use it with a minimum of these specifications for the best experience:
 
